@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T08:02:34Z",
+  "updated_at": "2026-12-15T08:03:50Z",
   "releases": [
     {
       "tag": "v0.1.0.1",
       "version": "0.1.0.1",
       "channel": "stable",
-      "released_at": "2026-12-15T08:02:34Z",
+      "released_at": "2026-12-15T08:03:50Z",
       "notes": "",
       "assets": [
         {
