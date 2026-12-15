@@ -13,13 +13,26 @@
 
 ## 下载地址
 
-附件统一挂在同仓库的 Release 上，地址规则固定：
+两种写法，**日常用 latest 别名**（链接里不含版本号段）：
 
 ```
+# 最新版：永远指向最近一次稳定发布
+https://github.com/xiezilong/ntfile/releases/latest/download/<文件名>
+
+# 指定版本：归档、回滚、复现问题时用
 https://github.com/xiezilong/ntfile/releases/download/v<四段版本号>/<文件名>
 ```
 
-例：`https://github.com/xiezilong/ntfile/releases/download/v0.1.0.1/nt-0.1.0.1-20261215-win-x64-setup.exe`
+例：`https://github.com/xiezilong/ntfile/releases/latest/download/nt-0.1.0.1-20261215-win-x64-setup.exe`
+
+两点说明：
+
+- latest 别名里的 `<文件名>` 本身带版本与日期，**每次发版会变**；当前的确切文件名以
+  `manifest.json` 的 `releases[0].assets` 为准。
+- 指定版本那条路径里的 `v<四段版本号>` 是 GitHub Releases 的固定路由，无法省略；
+  想要“路径里没有版本”只能用 latest 别名。
+- Assets 里自动出现的 `Source code (zip/tar.gz)` 是 GitHub 对 tag 打的**本仓库**归档，
+  不是客户端源码，且无法删除或隐藏，忽略即可。
 
 ## 版本号
 
