@@ -1,7 +1,22 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T08:03:50Z",
+  "updated_at": "2026-12-18T09:28:49Z",
   "releases": [
+    {
+      "tag": "v0.1.0.2",
+      "version": "0.1.0.2",
+      "channel": "stable",
+      "released_at": "2026-12-18T09:28:49Z",
+      "notes": "- 最新版 win-x64: https://github.com/xiezilong/ntfile/releases/latest/download/nt-0.1.0.2-20261218-win-x64-setup.exe",
+      "assets": [
+        {
+          "name": "nt-0.1.0.2-20261218-win-x64-setup.exe",
+          "platform": "win-x64",
+          "size": 88412628,
+          "sha256": "731be947053a4da34c525624da7ebb7047c2e6ebb87a4b178a26529618446ec8"
+        }
+      ]
+    },
     {
       "tag": "v0.1.0.1",
       "version": "0.1.0.1",
